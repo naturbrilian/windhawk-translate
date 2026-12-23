@@ -13,7 +13,7 @@ setup:
   INSTALLED_TEXT: "Pilih tindakan yang akan dilakukan."
   INSTALLED_SAME: "$(^NameDA) v${VERSION_DISPLAY} Sudah terpasang. Pilih tindakan yang ingin Anda lakukan."
   INSTALLED_OLD: "Versi lama $(^NameDA) sudah terpasang di sistem Anda. Pilih tindakan yang ingin Anda lakukan."
-  INSTALLED_NEW: "Versi baru $(^NameDA) sudah terpasang! Tidak direkomendasikan untuk memasang versi lama. Jika Anda yakin ingin memasang versi lama, sebaiknya copot pemasangan versi saat ini. Pilih tindakan yang ingin anda lakukan."
+  INSTALLED_NEW: "Versi baru $(^NameDA) sudah terpasang! Tidak direkomendasikan untuk memasang versi lama. Jika Anda yakin ingin memasang versi lama, sebaiknya copot pemasangan versi saat ini. Pilih tindakan yang ingin Anda lakukan."
   REINSTALL: "&Pasang ulang"
   UPDATE: "Per&barui"
   UNINSTALL: "&Copot Pemasangan"

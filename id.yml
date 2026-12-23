@@ -148,7 +148,7 @@ app:
       loadFailed: "Ulasan tidak dapat dimuat"
       write: "Tulis ulasan"
       reply: "Balas"
-      collapse: "Persempit ulasan dari {{name}}"
+      collapse: "Ciutkan ulasan dari {{name}}"
       expand: "Perluas ulasan dari {{name}}"
       vote: "Membantu"
       voted: "Anda menemukan ulasan yang membantu"
@@ -167,15 +167,15 @@ app:
         submit: "Kirim"
         nameRequired: "Silakan masukkan nama Anda"
         nameTooLong: "Nama terlalu panjang"
-        emailInvalid: "Silahkan masukkan alamat surel yang valid"
+        emailInvalid: "Silakan masukkan alamat surel yang valid"
         review:
-          purpose: "Bagikan pengalaman Anda dengan mod ini untuk membantu yang lain menentukan apakah akan menginstalnya. Menemukan bug atau punya ide untuk fitur? Silahkan <0>buka isu di GitHub</0> sebagai gantinya."
+          purpose: "Bagikan pengalaman Anda dengan mod ini untuk membantu yang lain menentukan apakah akan menginstalnya. Menemukan bug atau punya ide untuk fitur? Silakan <0>buka isu di GitHub</0> sebagai gantinya."
           content: "Ulasan"
           version: "Mengulas versi {{version}}"
           posted: "Terima kasih - ulasan Anda akan ditampilkan setelah ditinjau"
           failed: "Ulasan tidak dapat diposting"
           contentRequired: "Silakan tulis ulasan Anda"
-          contentTooShort: "Silakan tambah detail agar ulasan Anda sangat membantu, atau kasih penilaian atau vote untuk ulasan yang Anda setujui"
+          contentTooShort: "Silakan tambah detail agar ulasan Anda sangat membantu, atau beri penilaian atau vote untuk ulasan yang Anda setujui"
           contentTooLong: "Ulasan terlalu panjang"
           contentInvalid: "Ulasan ini mengandung karakter yang tidak dapat diposting"
         reply:
@@ -184,7 +184,7 @@ app:
           posted: "Terima kasih - balasan Anda akan ditampilkan setelah ditinjau"
           failed: "Balasan tidak dapat diposting"
           contentRequired: "Silakan tulis balasan Anda"
-          contentTooShort: "Silakan tambah detail agar balasan Anda sangat membantu, atau cukup beri vote untuk ulasan ini jika Anda setuju"
+          contentTooShort: "Silakan tambah detail agar balasan Anda lebih membantu, atau cukup beri vote untuk ulasan ini jika Anda setuju"
           contentTooLong: "Balasan terlalu panjang"
           contentInvalid: "Balasan ini mengandung karakter yang tidak dapat diposting"
     notRated: "Mod ini belum dinilai"
@@ -275,9 +275,9 @@ app:
       nonDefaultUnsaved: "Non-default, belum tersimpan"
       descriptionOf: "Deskripsi {{name}}"
       resetToDefault: "Kembalikan ke bawaan"
-      resetToDefaultValue: "Kembalikan ke default: {{value}}"
-      resetToDefaultOf: "Kembalikan {{name}} ke default"
-      resetToDefaultValueOf: "Kembalikan {{name}} ke default: {{value}}"
+      resetToDefaultValue: "Kembalikan ke bawaant: {{value}}"
+      resetToDefaultOf: "Kembalikan {{name}} ke bawaan"
+      resetToDefaultValueOf: "Kembalikan {{name}} ke bawaan: {{value}}"
       resetAll: "Kembalikan semua ke bawaan"
       resetAllConfirm: "Anda yakin ingin mengembalikan semua pengaturan mod ke bawaan?"
       yamlMode: "Mode teks"
@@ -345,7 +345,7 @@ app:
         showLogButton: "Tampilkan output catatan"
       modSettings:
         title: "Pengaturan Mod"
-        description: "Ekspor mudah atau bagikan pengaturan mod anda."
+        description: "Ekspor mudah atau bagikan pengaturan mod Anda."
         loadButton: "Muat"
         loadFormattedButton: "Muat diformat"
         invalidData: "Data JSON tidak valid"
@@ -361,10 +361,10 @@ app:
         description: "Abaikan daftar penyertaan/pengecualian proses mod dan gunakan hanya daftar kustom di atas."
       patternsMatchCriticalSystemProcesses:
         title: "Pertimbangkan pola daftar inklusi untuk proses sistem kritis"
-        description: "Secara bawaan, Windhawk hanya memuat mod di proses sistem kritis jika proses tersebut dicantumkan tanpa pola, misalnya <0>critical.exe</0>, bukan <0>*</0> atau <0>*.exe</0>. Untuk lebih lanjut tentang proses sistem kritis, silahkan menuju ke <1>dokumentasi</1>."
+        description: "Secara bawaan, Windhawk hanya memuat mod di proses sistem kritis jika proses tersebut dicantumkan tanpa pola, misalnya <0>critical.exe</0>, bukan <0>*</0> atau <0>*.exe</0>. Untuk lebih lanjut tentang proses sistem kritis, silakan menuju ke <1>dokumentasi</1>."
       userScope:
         title: "Konfigurasi terpisah untuk pengguna saat ini"
-        description: "Aktifkan opsi ini untuk mengonfigurasi pengaturan mod, status aktifnya, dan opsi lain di tab ini akan dipisahkan untuk pengguna Windows saat ini, tanpa mempengaruhi pengguna lainnya."
+        description: "Aktifkan opsi ini untuk mengonfigurasi pengaturan mod, status aktifnya, dan opsi lain di tab ini secara terpisah untuk pengguna Windows saat ini, tanpa memengaruhi pengguna lainnya."
         currentUser: "Pengguna saat ini: {{userName}}"
         confirmTitle: "Gunakan konfigurasi terpisah untuk pengguna saat ini?"
         confirmDescription: "Pengaturan mod, status aktifnya, dan opsi lainnya di tab ini hanya akan berlaku untuk pengguna Windows saat ini. Konfigurasi global akan disalin sebagai titik awal."
@@ -386,7 +386,7 @@ app:
       viewSubmission: "Lihat submisi di GitHub"
       switchToCatalog: "Beralih ke versi katalog"
       switchTitle: "Alihkan {{mod}} ke versi katalog"
-      switchNote: "Katalog mod Windhawk kini mencantumkan mod ini. Versi katalog akan menggantikan versi eksternal, dan pengaturan mod akan dipertahankan"
+      switchNote: "Katalog mod Windhawk kini mencantumkan mod ini. Versi katalog akan menggantikan versi eksternal, dan pengaturan mod akan dipertahankan."
       switchOk: "Beralih"
       replaceCatalog: "Timpa versi katalog"
       replaceCatalogNote: "Versi katalog untuk mod ini terinstal. Versi ini akan menimpanya, dan pengaturan mod akan dipertahankan."
@@ -511,7 +511,7 @@ app:
   settings:
     language:
       title: "Bahasa"
-      description: "Pilih bahasa tampilan yang anda sukai untuk Windhawk."
+      description: "Pilih bahasa tampilan yang Anda sukai untuk Windhawk."
       contribute: "<0>Kontribusi untuk terjemahan Baru</0>."
       credits: "Diterjemahkan oleh <0>Lieba Natur Brilian (naturbrilian)</0>."
       creditsLink: "https://github.com/naturbrilian"
@@ -548,7 +548,7 @@ app:
       description: "Anda akan menonaktifkan opsi ini untuk menutup Windhawk."
     alwaysCompileModsLocally:
       title: "Selalu kompilasi mod secara lokal"
-      description: "Secara bawaan, Windhawk mengunduh biner mod pra-kompilasi dari peladen Windhawk ketika tersedia. Aktifkan opsi ini untuk selalu mengompilasi mod secara lokal."
+      description: "Secara bawaan, Windhawk mengunduh biner mod prakompilasi dari peladen Windhawk ketika tersedia. Aktifkan opsi ini untuk selalu mengompilasi mod secara lokal."
     requireElevation:
       title: "Dibutuhkan elevasi UAC untuk menjalankan Windhawk"
       description: "Windhawk memerlukan administrator, tetapi untuk komputer single-user, mendapatkan prompt UAC setiap waktu bisa jadi menyebalkan, jadi Windhawk melewatinya. Aktifkan opsi ini untuk membutuhkan elevasi UAC untuk menjalankan Windhawk."
@@ -557,7 +557,7 @@ app:
       description: "Secara bawaan, Windhawk otomatis menampilkan dialog toolkit ketika mendeteksi taskbar tidak bisa diakses, baik karena ketidakstabilan sistem atau karena alasan lain. Dialog toolkit mengizinkan untuk menutup Windhawk, beralih ke mode aman, dan buat tindakan lain. Dialog toolkit juga bisa ditampilkan dengan pintasan keyboard Ctrl+Win+W."
     disableToolkitHotkey:
       title: "Nonaktifkan pintasan keyboard dialog toolkit"
-      description: "Secara bawaan, dialog toolkit bisa ditampilkan dengan pintasan keyboard Ctrl+Win+W Aktifkan opsi ini agar pintasan tersebut tidak didaftarkan, sebagai contoh jika bertabrakan dengan program lain."
+      description: "Secara bawaan, dialog toolkit bisa ditampilkan dengan pintasan keyboard Ctrl+Win+W. Aktifkan opsi ini agar pintasan tersebut tidak didaftarkan, sebagai contoh jika bertabrakan dengan program lain."
     modInitDialogDelay:
       title: "Penundaan dialog inisialisasi mod"
       description: "Jumlah milidetik untuk menunggu sebelum menampilkan dialog kemajuan untuk inisialisasi mod."
@@ -565,7 +565,7 @@ app:
       title: "Pengaturan lanjutan lainnya"
       restartNotice: "Windhawk akan dimulai ulang untuk menerapkan pengaturan."
       saveButton: "Simpan dan memulai ulang Windhawk"
-      unsavedChangesTitle: "Pengaturan tidak disimpan"
+      unsavedChangesTitle: "Pengaturan belum disimpan"
       unsavedChangesMessage: "Anda masih memiliki perubahan pengaturan yang belum disimpan. Anda yakin ingin membatalkannya?"
       unsavedChangesLeave: "Batalkan perubahan"
       unsavedChangesStay: "Tetap mengedit"
@@ -579,7 +579,7 @@ app:
     processList:
       titleExclusion: "Proses pengecualian daftar"
       descriptionExclusion: "Daftar nama/jalur proses yang tidak akan diinject Windhawk. Dapat berguna untuk kasus-kasus ketika Windhawk tidak kompatibel dengan program tertentu. Perhatikan bahwa menambahkan proses ke daftar ini tidak hanya akan mencegah Windhawk untuk menyesuaikannya, tetapi juga akan mencegah Windhawk untuk mencegat proses anak yang dibuat oleh proses ini. Ini akan menyebabkan Windhawk memuat mod dengan sedikit keterlambatan dalam kasus-kasus seperti itu."
-      descriptionExclusionWiki: "Untuk detail selengkapnya tentang proses pengecualian dan tentang daftar proses pengecualian bawaan, silahkan menuju ke <0>dokumentasi</0>."
+      descriptionExclusionWiki: "Untuk detail selengkapnya tentang proses pengecualian dan tentang daftar proses pengecualian bawaan, silakan menuju ke <0>dokumentasi</0>."
       excludeCriticalProcesses: "Kecualikan proses sistem kritis"
       excludeIncompatiblePrograms: "Kecualikan program yang diketahui tidak kompatibel"
       excludeGames: "Kecualikan gim yang dikenal"
@@ -591,10 +591,10 @@ app:
       invalidCharactersWarning: "Daftar proses berisi karakter tidak valid yang akan dihapus: {{invalidCharacters}}"
     userData:
       title: "Cadangkan & pulihkan"
-      description: "Cadangkan setup Windhawk Anda - pengaturan aplikasi dan mod anda dengan masing-masing pengaturan mod dan konfigurasi - ke sebuah berkas, atau pulihkan dari berkas tersebut."
+      description: "Cadangkan setup Windhawk Anda - pengaturan aplikasi dan mod Anda dengan masing-masing pengaturan mod dan konfigurasi - ke sebuah berkas, atau pulihkan dari berkas tersebut."
       exportAction: "Ekspor..."
       importAction: "Impor..."
-      appSettings: "Pengaturan Aplikasi"
+      appSettings: "Pengaturan aplikasi"
       notInArchive: "Tidak ada di arsip ini"
       mods: "Mod"
       settings: "Pengaturan"
@@ -628,12 +628,12 @@ app:
         importButton: "Impor"
         overwriteWarning_other: "{{count}} mod yang dipilih sudah terpasang dan akan ditimpa."
         installedUnknownWarning: "Tidak dapat memeriksa setiap mod yang sudah terinstal, sehingga beberapa mod mungkin ditimpa tanpa peringatan."
-        noPrecompiledTitle: "Prakompilasi mod lokal"
-        noPrecompiledDescription: "Prakompilasi setiap mod secara lokal, daripada mengunduh versi yang sudah dikompilasi sebelumnya."
+        noPrecompiledTitle: "Kompilasi mod secara lokal"
+        noPrecompiledDescription: "Kompilasi setiap mod secara lokal, daripada mengunduh versi yang sudah dikompilasi sebelumnya."
         network:
           none: "Mengimpor tidak membutuhkan koneksi internet"
           source: "Mengimpor ini membutuhkan koneksi internet untuk mengunduh kode sumber mod"
-          precompiled: "Pengimporan ini membutuhkan koneksi internet untuk mengunduh biner pra-kompilasi mod"
+          precompiled: "Pengimporan ini membutuhkan koneksi internet untuk mengunduh biner prakompilasi mod"
           sourceAndPrecompiled: "Pengimporan ini membutuhkan koneksi internet untuk mengunduh kode sumber dan biner prakompilasi mod"
         runningStatus: "Mengimpor mod {{current}} dari {{total}}"
         compilingFor: "Mengompilasi {{mod}} untuk {{target}}..."
@@ -662,7 +662,7 @@ app:
     update:
       title: "Pembaruan tersedia"
       subtitle: "Pastikan memperbarui Windhawk untuk mendapatkan fitur terbaru dan perbaikan bug"
-      changelogButton: "Log Perubahan"
+      changelogButton: "Catatan perubahan"
       modal:
         title: "Memperbarui Windhawk"
         downloading: "Mengunduh pembaruan..."
@@ -731,7 +731,7 @@ app:
     exit: "Tutup Mode Penyuntingan"
     exitConfirmation: "Perubahan sejak kompilasi terakhir yang berhasil akan hilang"
     exitButtonOk: "Tutup"
-    exitButtonCancel: "Pertahankan"
+    exitButtonCancel: "Tetap di sini"
   website:
     appHeader:
       mods: "Mod"
@@ -752,7 +752,7 @@ app:
       simple: "Sederhana"
       simpleDescription: "Tidak perlu ahli komputer untuk menggunakan Windhawk, bisa digunakan oleh semua orang. Mod canggih dapat diinstal hanya dengan beberapa klik, dan disesuaikan melalui opsi yang mudah digunakan."
       transparent: "Transparan"
-      transparentDescription: "Mod yang ditawarkan Windhawk bukanlah kotak hitam. Setiap modifikasi hadir dalam bentuk kode sumber, yang dapat ditinjau untuk memastikan bahwa mod tersebut melakukan persis seperti yang dijanjikan."
+      transparentDescription: "Mod yang ditawarkan Windhawk bukanlah kotak hitam. Setiap mod hadir dalam bentuk kode sumber, yang dapat ditinjau untuk memastikan bahwa mod tersebut melakukan persis seperti yang dijanjikan."
     modDetails:
       getWindhawk: "Dapatkan Windhawk untuk menginstal mod ini"
       openInWindhawk: "Buka di Windhawk"
